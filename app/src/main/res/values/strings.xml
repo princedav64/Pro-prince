@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pro Prince</string>
+    <string name="app_subtitle">Private HTTP/HTTPS &amp; SOCKS5 Proxy</string>
+    <string name="status_running">Running</string>
+    <string name="status_stopped">Stopped</string>
+    <string name="toggle_proxy_desc">Start or stop Pro Prince proxy</string>
+    <string name="label_live_traffic">LIVE TRAFFIC &amp; SPEED</string>
+    <string name="label_local_ip">ACTIVE LOCAL IPv4 (HOTSPOT / WI-FI)</string>
+    <string name="action_refresh">Refresh IP</string>
+</resources>
